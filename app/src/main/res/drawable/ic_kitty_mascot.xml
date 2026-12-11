@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Cat Head + Ears -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#EC4899"
+        android:strokeWidth="1.5"
+        android:pathData="M4,6 L7,2.5 L10,5.2 C10.6,5 11.3,5 12,5 C12.7,5 13.4,5 14,5.2 L17,2.5 L20,6 L20.5,12.5 C20.5,17.2 16.8,20.5 12,20.5 C7.2,20.5 3.5,17.2 3.5,12.5 Z" />
+    <!-- Left Inner Ear -->
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M5.5,6.5 L7.2,4.2 L9,5.8 Z" />
+    <!-- Right Inner Ear -->
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M18.5,6.5 L16.8,4.2 L15,5.8 Z" />
+    <!-- Eyes -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M8.5,11.5 A1.1,1.1 0 1,1 8.5,13.7 A1.1,1.1 0 1,1 8.5,11.5 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M15.5,11.5 A1.1,1.1 0 1,1 15.5,13.7 A1.1,1.1 0 1,1 15.5,11.5 Z" />
+    <!-- Blush Cheeks -->
+    <path
+        android:fillColor="#FBCFE8"
+        android:pathData="M6.8,14.2 A1.3,0.8 0 1,1 6.8,15.8 A1.3,0.8 0 1,1 6.8,14.2 Z" />
+    <path
+        android:fillColor="#FBCFE8"
+        android:pathData="M17.2,14.2 A1.3,0.8 0 1,1 17.2,15.8 A1.3,0.8 0 1,1 17.2,14.2 Z" />
+    <!-- Nose -->
+    <path
+        android:fillColor="#EC4899"
+        android:pathData="M11,13.8 L13,13.8 L12,15 Z" />
+    <!-- Smile -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#334155"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M10.2,15.8 Q11.1,16.7 12,15.4 Q12.9,16.7 13.8,15.8" />
+    <!-- Whiskers -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F472B6"
+        android:strokeWidth="1.1"
+        android:strokeLineCap="round"
+        android:pathData="M2.2,12.5 L5,13 M2.2,14.8 L5,14.5 M21.8,12.5 L19,13 M21.8,14.8 L19,14.5" />
+</vector>

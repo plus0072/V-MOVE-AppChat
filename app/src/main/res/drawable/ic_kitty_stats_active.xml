@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Cute Kitty Paw Print Active -->
+    <!-- Toe Beans -->
+    <path
+        android:fillColor="#F472B6"
+        android:pathData="M5.2,9.2 A1.8,2.2 0 1,1 5.2,13.6 A1.8,2.2 0 1,1 5.2,9.2 Z" />
+    <path
+        android:fillColor="#F472B6"
+        android:pathData="M9.5,5.5 A1.8,2.3 0 1,1 9.5,10.1 A1.8,2.3 0 1,1 9.5,5.5 Z" />
+    <path
+        android:fillColor="#F472B6"
+        android:pathData="M14.5,5.5 A1.8,2.3 0 1,1 14.5,10.1 A1.8,2.3 0 1,1 14.5,5.5 Z" />
+    <path
+        android:fillColor="#F472B6"
+        android:pathData="M18.8,9.2 A1.8,2.2 0 1,1 18.8,13.6 A1.8,2.2 0 1,1 18.8,9.2 Z" />
+    <!-- Main Paw Pad -->
+    <path
+        android:fillColor="#EC4899"
+        android:pathData="M12,12.2 C9.2,12.2 6.8,14.6 6.8,17.2 C6.8,19.4 8.6,20.5 10.4,20.2 C11.1,20.1 11.6,19.8 12,19.8 C12.4,19.8 12.9,20.1 13.6,20.2 C15.4,20.5 17.2,19.4 17.2,17.2 C17.2,14.6 14.8,12.2 12,12.2 Z" />
+    <!-- Cute Mini Heart/Highlight on Pad -->
+    <path
+        android:fillColor="#FCE7F3"
+        android:pathData="M10.5,15.5 A1.1,1.1 0 1,1 10.5,17.7 A1.1,1.1 0 1,1 10.5,15.5 Z" />
+</vector>

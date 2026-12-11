@@ -1,0 +1,8 @@
+{
+  "name": "V-MOVE Chat",
+  "description": "แอพแสดงข้อมูลการแชต LINE OA ยืนยันการจองกิจกรรม สรุปยอดจอง และสร้างการ์ด Flex Message สำหรับ V-MOVE CRM",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

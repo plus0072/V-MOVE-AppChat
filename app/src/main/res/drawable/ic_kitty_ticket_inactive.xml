@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Kitty Ticket Outline -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9D7A8C"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:pathData="M5,7 L6.5,3.5 L9.3,5.8 C10.1,5.5 11,5.4 12,5.4 C13,5.4 13.9,5.5 14.7,5.8 L17.5,3.5 L19,7 C20.1,7.3 21,8.3 21,9.5 L21,11.2 C20,11.2 19.2,12 19.2,13 C19.2,14 20,14.8 21,14.8 L21,17.5 C21,18.9 19.9,20 18.5,20 L5.5,20 C4.1,20 3,18.9 3,17.5 L3,14.8 C4,14.8 4.8,14 4.8,13 C4.8,12 4,11.2 3,11.2 L3,9.5 C3,8.3 3.9,7.3 5,7 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9D7A8C"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M8.5,12.5 L11.2,12.5 M12.8,12.5 L15.5,12.5 M8.5,15.8 L15.5,15.8 M9.5,7.8 L9.6,7.8 M14.4,7.8 L14.5,7.8" />
+</vector>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">V-MOVE แชต</string>
+    <string name="tab_chats">แชต LINE OA</string>
+    <string name="tab_bookings">รายการกิจกรรม</string>
+    <string name="tab_summary">สถิติรายการ</string>
+    <string name="action_refresh">รีเฟรชข้อมูล</string>
+    <string name="action_open_line_oa">เปิด LINE OA CHAT</string>
+    <string name="action_copy_and_send">คัดลอก &amp; ส่งแชท</string>
+    <string name="status_sent">ส่งแล้ว</string>
+    <string name="status_pending">รอส่งยืนยัน</string>
+</resources>
